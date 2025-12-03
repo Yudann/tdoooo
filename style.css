@@ -1,0 +1,85 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: white;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    background-color: #851bff;
+    color: white;
+    border-radius: 20px;
+    padding: 30px;
+    max-width: 500px;
+    width: 100%;
+}
+
+h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+.input-group {
+    display: flex;
+    margin-bottom: 25px;
+    gap: 10px;
+}
+
+#inputTodo {
+    flex: 1;
+    padding: 14px 16px;
+    border: 2px solid black;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+#inputTodo:focus {
+    outline: none;
+    border-color: #bc82ff;
+}
+
+#btnTambah {
+    background-color: #bc82ff;
+    color: white;
+    border: none;
+    font-size: 16px;
+    padding: 0 24px;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+#btnTambah:hover {
+    background-color: #ae67ff;
+}
+
+#listTodo {
+    list-style-type: none;
+}
+
+li {
+    background-color: #b778ff54;
+    padding: 10px;
+    font-size: 16px;
+    margin-bottom: 5px;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    border-left: 4px solid white;
+}
+
+li:hover {
+    background-color: #b778ff80;
+    transform: translateX(5px);
+}
